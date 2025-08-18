@@ -10,15 +10,15 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
-    file_searcher.cpp \
-    private/file_searcher_private.cpp \
-    private/file_searcher_worker.cpp
+    File_Searcher.cpp \
+    Private/File_SearcherPrivate.cpp \
+    Private/File_Searcher_Worker.cpp
 
 HEADERS += \
     File_Searcher_global.h \
-    file_searcher.h \
-    private/file_searcher_private.h \
-    private/file_searcher_worker.h
+    File_Searcher.h \
+    Private/File_SearcherPrivate.h \
+    Private/File_Searcher_Worker.h
 
 # Default rules for deployment.
 unix {
